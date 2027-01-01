@@ -1,0 +1,101 @@
+body {
+    background-color: #eaf0ff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+h1 {
+    color: #304c89;
+    text-align: center;
+}
+
+p {
+    text-align: center;
+    color: gray;
+}
+
+.input-box {
+    display: flex;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #4267b2;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #243f78;
+}
+
+.dashboard {
+    display: flex;
+    gap: 10px;
+    text-align: center;
+}
+
+.card {
+    flex: 1;
+    background-color: #dce8ff;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.card h2 {
+    color: #304c89;
+}
+
+.list-title {
+    margin-top: 30px;
+}
+
+li {
+    background-color: #f1f3f8;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+li:hover {
+    background-color: #dce8ff;
+}
+
+.done {
+    text-decoration: line-through;
+    color: gray;
+}
+
+@media (max-width: 500px) {
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .input-box {
+        flex-direction: column;
+    }
+}
